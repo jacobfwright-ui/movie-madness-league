@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T03:26:01.333Z",
+  "generatedAt": "2026-12-01T07:53:36.650Z",
   "source": "TMDb",
   "targetPerGenreDecade": 64,
   "movies": [
@@ -469,6 +469,22 @@
       "posterPath": "/1tjLivPad2PX8FAzWko7FPIb8d2.jpg"
     },
     {
+      "id": "andrei-rublev-1973",
+      "tmdbId": 895,
+      "title": "Andrei Rublev",
+      "year": 1973,
+      "decade": "1970s",
+      "genres": [
+        "Drama"
+      ],
+      "actors": [
+        "Anatoliy Solonitsyn",
+        "Ivan Lapikov"
+      ],
+      "posterFile": "andrei-rublev-1973.jpg",
+      "posterPath": "/jUihkn16SwPPIjuOyo6orHWUep6.jpg"
+    },
+    {
       "id": "don-t-look-now-1973",
       "tmdbId": 931,
       "title": "Don't Look Now",
@@ -825,7 +841,7 @@
         "Martin Balsam"
       ],
       "posterFile": "murder-on-the-orient-express-1974.jpg",
-      "posterPath": "/oJjKcuoH7SuiqZaEpHt2Nd5ZxNY.jpg"
+      "posterPath": "/6tHXXo9kciCKGp3kF0ffY9mjuOA.jpg"
     },
     {
       "id": "my-name-is-nobody-1974",
@@ -976,7 +992,7 @@
         "Marisa Berenson"
       ],
       "posterFile": "barry-lyndon-1975.jpg",
-      "posterPath": "/A0byHUHMwZ7dtBQtfZ44QIgDbjo.jpg"
+      "posterPath": "/gZFoY1aL5x7AlfCbLPp3ysAmHt6.jpg"
     },
     {
       "id": "dog-day-afternoon-1975",
@@ -1230,7 +1246,7 @@
         "Talia Shire"
       ],
       "posterFile": "rocky-1976.jpg",
-      "posterPath": "/1mcJmdbRLusxhoSGjFI3pbEboXt.jpg"
+      "posterPath": "/raayaQ9WTUGolsYHPWc2bGonu58.jpg"
     },
     {
       "id": "taxi-driver-1976",
@@ -3211,7 +3227,7 @@
       ],
       "actors": [
         "Kimberly Beck",
-        "Peter Barton"
+        "Corey Feldman"
       ],
       "posterFile": "friday-the-13th-the-final-chapter-1984.jpg",
       "posterPath": "/1J7zudfR3VLPwAf9lK5YPfSu0n6.jpg"
@@ -5203,8 +5219,7 @@
       "year": 1988,
       "decade": "1980s",
       "genres": [
-        "Action",
-        "Drama"
+        "Action"
       ],
       "actors": [
         "Jean-Claude Van Damme",
@@ -7800,7 +7815,7 @@
         "Laura Dern"
       ],
       "posterFile": "jurassic-park-1993.jpg",
-      "posterPath": "/d9mtMGQDLANKieb9PbD3yK7xxzo.jpg"
+      "posterPath": "/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg"
     },
     {
       "id": "last-action-hero-1993",
@@ -8306,7 +8321,7 @@
         "Elizabeth Perkins"
       ],
       "posterFile": "miracle-on-34th-street-1994.jpg",
-      "posterPath": "/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
+      "posterPath": "/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
     },
     {
       "id": "naked-gun-33-the-final-insult-1994",
@@ -9153,7 +9168,8 @@
       "decade": "1990s",
       "genres": [
         "Action",
-        "Adventure"
+        "Adventure",
+        "Science Fiction"
       ],
       "actors": [
         "Kevin Costner",
@@ -9285,7 +9301,7 @@
         "Sean Connery"
       ],
       "posterFile": "dragonheart-1996.jpg",
-      "posterPath": "/1J2FvxEoEKMFT9TjUdfhm0MJhZD.jpg"
+      "posterPath": "/tlA0OkSlAShVytfZ591kZBc4gwF.jpg"
     },
     {
       "id": "fargo-1996",
@@ -9739,7 +9755,7 @@
         "Winona Ryder"
       ],
       "posterFile": "alien-resurrection-1997.jpg",
-      "posterPath": "/9aRDMlU5Zwpysilm0WCWzU2PCFv.jpg"
+      "posterPath": "/ivgE8yreRjesjApjbe1svgwpHHD.jpg"
     },
     {
       "id": "as-good-as-it-gets-1997",
@@ -10243,7 +10259,7 @@
         "Sean Penn"
       ],
       "posterFile": "the-game-1997.jpg",
-      "posterPath": "/eRInC7NTiDkt6dnm7Ryzu4hQZEs.jpg"
+      "posterPath": "/4UOa079915QjiTA2u5hT2yKVgUu.jpg"
     },
     {
       "id": "the-jackal-1997",
@@ -12291,7 +12307,7 @@
         "Taylor Momsen"
       ],
       "posterFile": "how-the-grinch-stole-christmas-2000.jpg",
-      "posterPath": "/1WZbbPApEivA421gCOluuzMMKCk.jpg"
+      "posterPath": "/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
     },
     {
       "id": "me-myself-irene-2000",
@@ -12880,7 +12896,7 @@
         "Romance"
       ],
       "actors": [
-        "Maggie Cheung Man-yuk",
+        "Maggie Cheung Man-Yuk",
         "Tony Leung Chiu-wai"
       ],
       "posterFile": "in-the-mood-for-love-2001.jpg",
@@ -13370,7 +13386,7 @@
         "Julianna Margulies"
       ],
       "posterFile": "ghost-ship-2002.jpg",
-      "posterPath": "/qT9jhRnf67dmMNpX2FmNPMeuW57.jpg"
+      "posterPath": "/n9OjV2LxF3xprnh03KZqyK85G1u.jpg"
     },
     {
       "id": "harry-potter-and-the-chamber-of-secrets-2002",
@@ -13491,7 +13507,7 @@
         "Anthony Hopkins"
       ],
       "posterFile": "red-dragon-2002.jpg",
-      "posterPath": "/ou9ZKA2cms02b7CdCdVqGkKu0O0.jpg"
+      "posterPath": "/S8ozwficrsdBF1V8glQyCMzGg5.jpg"
     },
     {
       "id": "reign-of-fire-2002",
@@ -13735,7 +13751,7 @@
         "Madeleine Stowe"
       ],
       "posterFile": "we-were-soldiers-2002.jpg",
-      "posterPath": "/nzeSYldx7wIrwycLKHKHTTUJNWh.jpg"
+      "posterPath": "/q2LeLzw4q9HTelkKx29dyTMf5zK.jpg"
     },
     {
       "id": "windtalkers-2002",
@@ -17864,7 +17880,7 @@
         "Lina Leandersson"
       ],
       "posterFile": "let-the-right-one-in-2008.jpg",
-      "posterPath": "/7IG4WjaAOVDlLvLUkh513HSwhW8.jpg"
+      "posterPath": "/1WnuPsOam27hTy8xsV748NqmoAA.jpg"
     },
     {
       "id": "mamma-mia-2008",
@@ -19327,7 +19343,7 @@
         "Joseph Gordon-Levitt"
       ],
       "posterFile": "inception-2010.jpg",
-      "posterPath": "/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg"
+      "posterPath": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg"
     },
     {
       "id": "iron-man-2-2010",
@@ -20505,7 +20521,7 @@
         "Michael Fassbender"
       ],
       "posterFile": "prometheus-2012.jpg",
-      "posterPath": "/qsYQflQhOuhDpQ0W2aOcwqgDAeI.jpg"
+      "posterPath": "/twTmUKjBBOs9y9ifsKpWbcGOQIz.jpg"
     },
     {
       "id": "rock-of-ages-2012",
@@ -21615,6 +21631,7 @@
       "year": 2013,
       "decade": "2010s",
       "genres": [
+        "Action",
         "Comedy",
         "Horror",
         "Romance",
@@ -21873,7 +21890,7 @@
         "Sarah Gadon"
       ],
       "posterFile": "dracula-untold-2014.jpg",
-      "posterPath": "/m5h3NtZ2ZfryIHl1MvatmANvIqQ.jpg"
+      "posterPath": "/bR5WxAytrI8fgoxNhaxey6bxicZ.jpg"
     },
     {
       "id": "edge-of-tomorrow-2014",
@@ -24789,24 +24806,6 @@
       "posterPath": "/v4tbRRX0OSOHcgz2869rEjcBwOJ.jpg"
     },
     {
-      "id": "resident-evil-the-final-chapter-2017",
-      "tmdbId": 173897,
-      "title": "Resident Evil: The Final Chapter",
-      "year": 2017,
-      "decade": "2010s",
-      "genres": [
-        "Action",
-        "Horror",
-        "Science Fiction"
-      ],
-      "actors": [
-        "Milla Jovovich",
-        "Iain Glen"
-      ],
-      "posterFile": "resident-evil-the-final-chapter-2017.jpg",
-      "posterPath": "/gytKL6fimeiTIjd9kl5bfjY2k4C.jpg"
-    },
-    {
       "id": "spider-man-homecoming-2017",
       "tmdbId": 315635,
       "title": "Spider-Man: Homecoming",
@@ -25068,7 +25067,7 @@
         "Chris Pine"
       ],
       "posterFile": "wonder-woman-2017.jpg",
-      "posterPath": "/v4ncgZjG2Zu8ZW5al1vIZTsSjqX.jpg"
+      "posterPath": "/lTAmu88GzRysbbA85ib2KB1jLGg.jpg"
     },
     {
       "id": "xxx-return-of-xander-cage-2017",
@@ -25690,6 +25689,7 @@
       "year": 2019,
       "decade": "2010s",
       "genres": [
+        "Fantasy",
         "Horror"
       ],
       "actors": [
@@ -26373,7 +26373,9 @@
       "year": 2019,
       "decade": "2010s",
       "genres": [
-        "Comedy"
+        "Action",
+        "Comedy",
+        "Horror"
       ],
       "actors": [
         "Jesse Eisenberg",
@@ -27076,6 +27078,23 @@
       ],
       "posterFile": "the-outpost-2020.jpg",
       "posterPath": "/saN1UywIQMQNXYx2ag9j2tPwaVl.jpg"
+    },
+    {
+      "id": "the-prom-2020",
+      "tmdbId": 611213,
+      "title": "The Prom",
+      "year": 2020,
+      "decade": "2020s",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "actors": [
+        "Meryl Streep",
+        "James Corden"
+      ],
+      "posterFile": "the-prom-2020.jpg",
+      "posterPath": "/i7An8UravfzqaU7SuumaWEVRqVU.jpg"
     },
     {
       "id": "the-traitor-2020",
@@ -28007,8 +28026,7 @@
       "genres": [
         "Action",
         "Crime / Thriller",
-        "Horror",
-        "War / Western"
+        "Horror"
       ],
       "actors": [
         "Ana de la Reguera",
@@ -28650,7 +28668,6 @@
       "decade": "2020s",
       "genres": [
         "Crime / Thriller",
-        "Horror",
         "Science Fiction"
       ],
       "actors": [
@@ -29280,6 +29297,24 @@
       "posterPath": "/ggf37TpcKaxwguhvtNn6MQpyqBn.jpg"
     },
     {
+      "id": "the-innocents-2022",
+      "tmdbId": 660942,
+      "title": "The Innocents",
+      "year": 2022,
+      "decade": "2020s",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "actors": [
+        "Rakel Lenora Fløttum",
+        "Alva Brynsmo Ramstad"
+      ],
+      "posterFile": "the-innocents-2022.jpg",
+      "posterPath": "/dqvkxOLmnHgDOqZlT7GgMWEQViR.jpg"
+    },
+    {
       "id": "the-lost-city-2022",
       "tmdbId": 752623,
       "title": "The Lost City",
@@ -29550,8 +29585,7 @@
       "decade": "2020s",
       "genres": [
         "Action",
-        "Comedy",
-        "Fantasy"
+        "Comedy"
       ],
       "actors": [
         "David Harbour",
@@ -30754,7 +30788,7 @@
         "Aisling Franciosi"
       ],
       "posterFile": "the-last-voyage-of-the-demeter-2023.jpg",
-      "posterPath": "/nrtbv6Cew7qC7k9GsYSf5uSmuKh.jpg"
+      "posterPath": "/p7I1fXJpWAnfFdkjRxApZo7SjhA.jpg"
     },
     {
       "id": "the-little-mermaid-2023",
@@ -31683,6 +31717,23 @@
       "posterPath": "/A7EByudX0eOzlkQ2FIbogzyazm2.jpg"
     },
     {
+      "id": "the-bikeriders-2024",
+      "tmdbId": 1008409,
+      "title": "The Bikeriders",
+      "year": 2024,
+      "decade": "2020s",
+      "genres": [
+        "Crime / Thriller",
+        "Drama"
+      ],
+      "actors": [
+        "Jodie Comer",
+        "Austin Butler"
+      ],
+      "posterFile": "the-bikeriders-2024.jpg",
+      "posterPath": "/ApMuukdDAOR2rgaFDZIcjfigi64.jpg"
+    },
+    {
       "id": "the-fall-guy-2024",
       "tmdbId": 746036,
       "title": "The Fall Guy",
@@ -31839,6 +31890,24 @@
       ],
       "posterFile": "we-live-in-time-2024.jpg",
       "posterPath": "/oeDNBgnlGF6rnyX1P1K8Vl2f3lW.jpg"
+    },
+    {
+      "id": "white-christmas-2024",
+      "tmdbId": 13368,
+      "title": "White Christmas",
+      "year": 2024,
+      "decade": "2020s",
+      "genres": [
+        "Comedy",
+        "Musical",
+        "Romance"
+      ],
+      "actors": [
+        "Bing Crosby",
+        "Danny Kaye"
+      ],
+      "posterFile": "white-christmas-2024.jpg",
+      "posterPath": "/A5kBQsHKbIptxJyELEpHQJROCRj.jpg"
     },
     {
       "id": "wicked-2024",
@@ -32509,6 +32578,22 @@
       "posterPath": "/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
     },
     {
+      "id": "the-conjuring-last-rites-2025",
+      "tmdbId": 1038392,
+      "title": "The Conjuring: Last Rites",
+      "year": 2025,
+      "decade": "2020s",
+      "genres": [
+        "Horror"
+      ],
+      "actors": [
+        "Patrick Wilson",
+        "Vera Farmiga"
+      ],
+      "posterFile": "the-conjuring-last-rites-2025.jpg",
+      "posterPath": "/umvkcIb0XAk486TEmx1V5aVzhbm.jpg"
+    },
+    {
       "id": "the-fantastic-4-first-steps-2025",
       "tmdbId": 617126,
       "title": "The Fantastic 4: First Steps",
@@ -32691,8 +32776,8 @@
       "decade": "2020s",
       "genres": [
         "Adventure",
-        "Fantasy",
-        "Romance"
+        "Drama",
+        "Fantasy"
       ],
       "actors": [
         "Cynthia Erivo",
@@ -32716,7 +32801,7 @@
         "Jacob Elordi"
       ],
       "posterFile": "wuthering-heights-2026.jpg",
-      "posterPath": "/ywRO5dyE8RyyXJd6cvd69jLZeic.jpg"
+      "posterPath": "/3YBce6dTh1D5oCMITXk2S5QhPt.jpg"
     },
     {
       "id": "backrooms-2026",
@@ -32988,8 +33073,8 @@
         "Comedy"
       ],
       "actors": [
-        "Marlon Wayans",
-        "Shawn Wayans"
+        "Anna Faris",
+        "Regina Hall"
       ],
       "posterFile": "scary-movie-2026.jpg",
       "posterPath": "/znHT8peERZRWG1ME3r0Db0EV8k8.jpg"
@@ -33170,23 +33255,6 @@
       ],
       "posterFile": "the-odyssey-2026.jpg",
       "posterPath": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
-    },
-    {
-      "id": "the-sheep-detectives-2026",
-      "tmdbId": 1301421,
-      "title": "The Sheep Detectives",
-      "year": 2026,
-      "decade": "2020s",
-      "genres": [
-        "Comedy",
-        "Crime / Thriller"
-      ],
-      "actors": [
-        "Hugh Jackman",
-        "Nicholas Braun"
-      ],
-      "posterFile": "the-sheep-detectives-2026.jpg",
-      "posterPath": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg"
     },
     {
       "id": "tuner-2026",

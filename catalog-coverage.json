@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T03:26:01.333Z",
+  "generatedAt": "2026-12-01T07:53:36.650Z",
   "targetPerGenreDecade": 64,
   "buckets": [
     {
@@ -33,7 +33,7 @@
     {
       "decade": "1970s",
       "category": "Drama",
-      "found": 54,
+      "found": 55,
       "target": 64,
       "ready": false
     },
@@ -222,7 +222,7 @@
     {
       "decade": "1990s",
       "category": "Science Fiction",
-      "found": 57,
+      "found": 58,
       "target": 64,
       "ready": false
     },
@@ -439,7 +439,7 @@
     {
       "decade": "2020s",
       "category": "Musical",
-      "found": 23,
+      "found": 24,
       "target": 64,
       "ready": false
     },
@@ -460,7 +460,7 @@
     {
       "decade": "2020s",
       "category": "War / Western",
-      "found": 41,
+      "found": 40,
       "target": 64,
       "ready": false
     }
