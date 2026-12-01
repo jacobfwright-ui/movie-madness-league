@@ -1294,6 +1294,81 @@
     max-width: 220px;
   }
 }
+    .decade-heatmap {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.decade-heat-row {
+  display: grid;
+  grid-template-columns: 70px minmax(100px, 1fr) 115px;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.decade-heat-label {
+  color: #dbeafe;
+  font-size: 0.85rem;
+  font-weight: 900;
+}
+
+.decade-heat-track {
+  height: 1.35rem;
+  overflow: hidden;
+  border: 1px solid #344668;
+  border-radius: 7px;
+  background: #0d1527;
+}
+
+.decade-heat-fill {
+  display: flex;
+  align-items: center;
+  min-width: 2rem;
+  height: 100%;
+  padding-left: 0.45rem;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #1d4ed8, #7dd3fc);
+  color: #061525;
+  font-size: 0.72rem;
+  font-weight: 950;
+  transition: width 0.3s ease;
+}
+
+.decade-heat-fill.favorite {
+  background: linear-gradient(90deg, #d97706, #f5c75c);
+  color: #2d2000;
+}
+
+.decade-heat-stats {
+  color: var(--muted);
+  font-size: 0.78rem;
+  text-align: right;
+}
+
+.decade-heat-summary {
+  margin-bottom: 0.85rem;
+  padding: 0.75rem;
+  border: 1px solid #4b628f;
+  border-radius: 9px;
+  background: #10182b;
+  color: #dbeafe;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .decade-heat-row {
+    grid-template-columns: 58px minmax(80px, 1fr) 82px;
+    gap: 0.45rem;
+  }
+
+  .decade-heat-label {
+    font-size: 0.76rem;
+  }
+
+  .decade-heat-stats {
+    font-size: 0.68rem;
+  }
+}
     
   </style>
 </head>
@@ -1510,7 +1585,19 @@
 
   <div id="movieProfile"></div>
 </section>
-    
+
+    <section class="panel">
+  <div class="panel-heading">
+    <div>
+      <h2>Decade Preference Heat Map</h2>
+      <p class="muted">
+        Shows how often you select movies from each decade across all completed matchups.
+      </p>
+    </div>
+  </div>
+
+  <div id="decadeHeatMap"></div>
+</section>
     <section class="panel">
       <div class="panel-heading">
         <h2>Favorite Actors</h2>
@@ -4275,6 +4362,132 @@ function renderAchievements() {
     </div>
   `;
 }
+
+    function calculateDecadeHeatMap() {
+  const decadeStats = {};
+
+  DECADES.forEach(decade => {
+    decadeStats[decade] = {
+      decade,
+      appearances: 0,
+      wins: 0,
+      winPercentage: 0
+    };
+  });
+
+  state.tournaments.forEach(tournament => {
+    tournament.rounds.forEach(round => {
+      round.matches.forEach(match => {
+        if (!match.movieAId || !match.movieBId || !match.winnerId) {
+          return;
+        }
+
+        const movieA = getMovie(match.movieAId);
+        const movieB = getMovie(match.movieBId);
+        const winner = getMovie(match.winnerId);
+
+        if (movieA && decadeStats[movieA.decade]) {
+          decadeStats[movieA.decade].appearances += 1;
+        }
+
+        if (movieB && decadeStats[movieB.decade]) {
+          decadeStats[movieB.decade].appearances += 1;
+        }
+
+        if (winner && decadeStats[winner.decade]) {
+          decadeStats[winner.decade].wins += 1;
+        }
+      });
+    });
+  });
+
+  return Object.values(decadeStats)
+    .map(record => ({
+      ...record,
+      winPercentage: record.appearances
+        ? (record.wins / record.appearances) * 100
+        : 0
+    }))
+    .sort((a, b) => Number(a.decade.slice(0, 4)) - Number(b.decade.slice(0, 4)));
+}
+
+function renderDecadeHeatMap() {
+  const container = document.querySelector("#decadeHeatMap");
+
+  if (!container) {
+    return;
+  }
+
+  const records = calculateDecadeHeatMap();
+  const activeRecords = records.filter(record => record.appearances > 0);
+
+  if (!activeRecords.length) {
+    container.innerHTML = `
+      <p class="muted">
+        Complete at least one matchup to begin building your decade preference heat map.
+      </p>
+    `;
+    return;
+  }
+
+  const favorite = [...activeRecords].sort((a, b) => {
+    return (
+      b.winPercentage - a.winPercentage ||
+      b.wins - a.wins ||
+      b.appearances - a.appearances
+    );
+  })[0];
+
+  container.innerHTML = `
+    <div class="decade-heat-summary">
+      <strong>Current Favorite Era:</strong>
+      ${escapeHtml(favorite.decade)}
+      — ${favorite.winPercentage.toFixed(0)}% win rate
+      (${favorite.wins} selected winner${favorite.wins === 1 ? "" : "s"})
+    </div>
+
+    <div class="decade-heatmap">
+      ${records.map(record => {
+        const width = record.appearances
+          ? Math.max(4, record.winPercentage)
+          : 0;
+
+        const favoriteClass =
+          record.decade === favorite.decade
+            ? "favorite"
+            : "";
+
+        return `
+          <div class="decade-heat-row">
+            <div class="decade-heat-label">
+              ${escapeHtml(record.decade)}
+            </div>
+
+            <div class="decade-heat-track">
+              ${
+                record.appearances
+                  ? `
+                    <div
+                      class="decade-heat-fill ${favoriteClass}"
+                      style="width:${width}%"
+                    >
+                      ${record.winPercentage.toFixed(0)}%
+                    </div>
+                  `
+                  : ""
+              }
+            </div>
+
+            <div class="decade-heat-stats">
+              ${record.wins} win${record.wins === 1 ? "" : "s"} /
+              ${record.appearances} matchup${record.appearances === 1 ? "" : "s"}
+            </div>
+          </div>
+        `;
+      }).join("")}
+    </div>
+  `;
+}
     
     function render() {
       const tournament = getCurrentTournament();
@@ -4288,6 +4501,7 @@ function renderAchievements() {
         renderWatchlist();
         renderRecommendations();
         renderMovieProfile();
+        renderDecadeHeatMap();
         renderWatchlistTournamentStatus();
         renderTournamentHistory();
         renderAchievements();
