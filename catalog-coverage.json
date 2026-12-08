@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:53:36.650Z",
+  "generatedAt": "2026-12-08T05:47:04.705Z",
   "targetPerGenreDecade": 64,
   "buckets": [
     {
@@ -89,7 +89,7 @@
     {
       "decade": "1980s",
       "category": "Adventure",
-      "found": 57,
+      "found": 56,
       "target": 64,
       "ready": false
     },
@@ -229,7 +229,7 @@
     {
       "decade": "1990s",
       "category": "War / Western",
-      "found": 20,
+      "found": 21,
       "target": 64,
       "ready": false
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:53:36.650Z",
+  "generatedAt": "2026-12-08T05:47:04.705Z",
   "source": "TMDb",
   "targetPerGenreDecade": 64,
   "movies": [
@@ -1078,7 +1078,7 @@
         "Brad Dourif"
       ],
       "posterFile": "one-flew-over-the-cuckoo-s-nest-1975.jpg",
-      "posterPath": "/kjWsMh72V6d8KRLV4EOoSJLT1H7.jpg"
+      "posterPath": "/plsE0GBF4iZbmdnadWiomZLsy87.jpg"
     },
     {
       "id": "the-rocky-horror-picture-show-1975",
@@ -2087,9 +2087,8 @@
       "year": 1980,
       "decade": "1980s",
       "genres": [
-        "Action",
-        "Adventure",
         "Comedy",
+        "Crime / Thriller",
         "Musical"
       ],
       "actors": [
@@ -2621,6 +2620,7 @@
       "year": 1982,
       "decade": "1980s",
       "genres": [
+        "Action",
         "Drama"
       ],
       "actors": [
@@ -4117,7 +4117,7 @@
         "Ilan Mitchell-Smith"
       ],
       "posterFile": "weird-science-1985.jpg",
-      "posterPath": "/AsFxOHwUlK7mTOkC5p6SySsdEjz.jpg"
+      "posterPath": "/jaEauZd2joSAKn42D83gm3S0y3F.jpg"
     },
     {
       "id": "witness-1985",
@@ -5292,7 +5292,7 @@
       ],
       "actors": [
         "Eddie Murphy",
-        "Shari Headley"
+        "Arsenio Hall"
       ],
       "posterFile": "coming-to-america-1988.jpg",
       "posterPath": "/djRAvxyvvN2yqlJKDbT3uy4vOBw.jpg"
@@ -6419,7 +6419,7 @@
         "Frances McDormand"
       ],
       "posterFile": "darkman-1990.jpg",
-      "posterPath": "/9fxGRzlINIvfPFhizMgbQaDDrK.jpg"
+      "posterPath": "/xTB6EIDz4chQnVlMnLHOK7gPMlv.jpg"
     },
     {
       "id": "days-of-thunder-1990",
@@ -8321,7 +8321,7 @@
         "Elizabeth Perkins"
       ],
       "posterFile": "miracle-on-34th-street-1994.jpg",
-      "posterPath": "/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+      "posterPath": "/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
     },
     {
       "id": "naked-gun-33-the-final-insult-1994",
@@ -8606,6 +8606,23 @@
       ],
       "posterFile": "wolf-1994.jpg",
       "posterPath": "/itfb9DhJrUUyGFk63HDdmWenlzw.jpg"
+    },
+    {
+      "id": "wyatt-earp-1994",
+      "tmdbId": 12160,
+      "title": "Wyatt Earp",
+      "year": 1994,
+      "decade": "1990s",
+      "genres": [
+        "Drama",
+        "War / Western"
+      ],
+      "actors": [
+        "Kevin Costner",
+        "Dennis Quaid"
+      ],
+      "posterFile": "wyatt-earp-1994.jpg",
+      "posterPath": "/51LItgyecu2KMAtIchYogEykCIu.jpg"
     },
     {
       "id": "a-little-princess-1995",
@@ -13543,7 +13560,7 @@
         "Michelle Rodriguez"
       ],
       "posterFile": "resident-evil-2002.jpg",
-      "posterPath": "/1UKNef590A0ZaMnxsscIcWuK1Em.jpg"
+      "posterPath": "/lYz5UzMJX6pNtu8yAOBxQ32L9Nm.jpg"
     },
     {
       "id": "road-to-perdition-2002",
@@ -14133,22 +14150,6 @@
       ],
       "posterFile": "peter-pan-2003.jpg",
       "posterPath": "/6QdU3TZZrIvXFzoHOwafZAynFjB.jpg"
-    },
-    {
-      "id": "phone-booth-2003",
-      "tmdbId": 1817,
-      "title": "Phone Booth",
-      "year": 2003,
-      "decade": "2000s",
-      "genres": [
-        "Crime / Thriller"
-      ],
-      "actors": [
-        "Colin Farrell",
-        "Kiefer Sutherland"
-      ],
-      "posterFile": "phone-booth-2003.jpg",
-      "posterPath": "/5bRvXrcLmYz9ZNQsPIPqs7HVwb2.jpg"
     },
     {
       "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003",
@@ -14860,7 +14861,7 @@
         "Sienna Guillory"
       ],
       "posterFile": "resident-evil-apocalypse-2004.jpg",
-      "posterPath": "/r9j1FEYGGMkZAM47jFeVf4yTlVV.jpg"
+      "posterPath": "/qZkjglcHFEy58KZeFRMXtTLGeWd.jpg"
     },
     {
       "id": "saw-2004",
@@ -14895,7 +14896,7 @@
         "Richard Ng Man-tat"
       ],
       "posterFile": "shaolin-soccer-2004.jpg",
-      "posterPath": "/z6ZQqwoxWy9muIxwUP4K2zWw7BU.jpg"
+      "posterPath": "/kVpq68NxChzynK7otaymRSaWR8p.jpg"
     },
     {
       "id": "shaun-of-the-dead-2004",
@@ -15173,7 +15174,7 @@
         "Maria Bello"
       ],
       "posterFile": "a-history-of-violence-2005.jpg",
-      "posterPath": "/ptJKY9WGDUUL064ge3jW78zBX0t.jpg"
+      "posterPath": "/rrc6GiAKHDrUjp8OmdVng9hRWBn.jpg"
     },
     {
       "id": "batman-begins-2005",
@@ -15771,7 +15772,7 @@
         "Reese Witherspoon"
       ],
       "posterFile": "walk-the-line-2005.jpg",
-      "posterPath": "/p8lPTjvjOjTfvC1E9pmMwcF9vkn.jpg"
+      "posterPath": "/zMkD6FVikyPNnigoupO7vD5ti9p.jpg"
     },
     {
       "id": "war-of-the-worlds-2005",
@@ -17168,7 +17169,7 @@
         "Oded Fehr"
       ],
       "posterFile": "resident-evil-extinction-2007.jpg",
-      "posterPath": "/6yaLr7Ymg5cvbtSVi5hHwBKx35I.jpg"
+      "posterPath": "/AjZl19aWAE9zb14uCmxfnFDcxgE.jpg"
     },
     {
       "id": "rush-hour-3-2007",
@@ -18246,6 +18247,23 @@
       "posterPath": "/7QH5p5BF582k6qHufCKjftfkqWH.jpg"
     },
     {
+      "id": "transporter-3-2008",
+      "tmdbId": 13387,
+      "title": "Transporter 3",
+      "year": 2008,
+      "decade": "2000s",
+      "genres": [
+        "Action",
+        "Crime / Thriller"
+      ],
+      "actors": [
+        "Jason Statham",
+        "Natalya Rudakova"
+      ],
+      "posterFile": "transporter-3-2008.jpg",
+      "posterPath": "/o4w9VF3GRZuXe9NHHvZ07pJespl.jpg"
+    },
+    {
       "id": "tropic-thunder-2008",
       "tmdbId": 7446,
       "title": "Tropic Thunder",
@@ -18697,7 +18715,7 @@
         "Rose Byrne"
       ],
       "posterFile": "knowing-2009.jpg",
-      "posterPath": "/OG0mxQt4YaNIWiz8EKJSHe9lPh.jpg"
+      "posterPath": "/nO9gTGDNdYnPr9ILKNQmk6EVTVR.jpg"
     },
     {
       "id": "law-abiding-citizen-2009",
@@ -19080,7 +19098,7 @@
         "Rachel McAdams"
       ],
       "posterFile": "the-time-traveler-s-wife-2009.jpg",
-      "posterPath": "/J3ewuzQwhFro0pDpdcbZ4j7MYy.jpg"
+      "posterPath": "/5Ntq0wHXlx4SYYz4w1vxbA3ihm.jpg"
     },
     {
       "id": "the-ugly-truth-2009",
@@ -21631,11 +21649,9 @@
       "year": 2013,
       "decade": "2010s",
       "genres": [
-        "Action",
         "Comedy",
         "Horror",
-        "Romance",
-        "Science Fiction"
+        "Romance"
       ],
       "actors": [
         "Nicholas Hoult",
@@ -26627,23 +26643,6 @@
       "posterPath": "/dqA2FCzz4OMmXLitKopzf476RVB.jpg"
     },
     {
-      "id": "i-m-thinking-of-ending-things-2020",
-      "tmdbId": 500840,
-      "title": "I'm Thinking of Ending Things",
-      "year": 2020,
-      "decade": "2020s",
-      "genres": [
-        "Crime / Thriller",
-        "Drama"
-      ],
-      "actors": [
-        "Jesse Plemons",
-        "Jessie Buckley"
-      ],
-      "posterFile": "i-m-thinking-of-ending-things-2020.jpg",
-      "posterPath": "/5ynWWapdl45hJXUh0KIevxSG9JQ.jpg"
-    },
-    {
       "id": "jingle-jangle-a-christmas-journey-2020",
       "tmdbId": 622855,
       "title": "Jingle Jangle: A Christmas Journey",
@@ -27559,6 +27558,7 @@
       "year": 2021,
       "decade": "2020s",
       "genres": [
+        "Crime / Thriller",
         "Horror"
       ],
       "actors": [
@@ -28441,7 +28441,8 @@
       "decade": "2020s",
       "genres": [
         "Action",
-        "Crime / Thriller"
+        "Crime / Thriller",
+        "Drama"
       ],
       "actors": [
         "Jake Gyllenhaal",
@@ -28668,6 +28669,7 @@
       "decade": "2020s",
       "genres": [
         "Crime / Thriller",
+        "Horror",
         "Science Fiction"
       ],
       "actors": [
@@ -29744,7 +29746,7 @@
         "Evangeline Lilly"
       ],
       "posterFile": "ant-man-and-the-wasp-quantumania-2023.jpg",
-      "posterPath": "/qnqGbB22YJ7dSs4o6M7exTpNxPz.jpg"
+      "posterPath": "/14SLpyaZRyld83ERrxbjvD73D6Q.jpg"
     },
     {
       "id": "anyone-but-you-2023",
@@ -30839,7 +30841,7 @@
         "Daniel Zovatto"
       ],
       "posterFile": "the-pope-s-exorcist-2023.jpg",
-      "posterPath": "/jFC4LS5qTAT3PinzdEzINfu1CV9.jpg"
+      "posterPath": "/aW3qqqlxcmvANJGQ9AvqAyXS2Gh.jpg"
     },
     {
       "id": "the-wonderful-story-of-henry-sugar-2023",
@@ -32578,22 +32580,6 @@
       "posterPath": "/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
     },
     {
-      "id": "the-conjuring-last-rites-2025",
-      "tmdbId": 1038392,
-      "title": "The Conjuring: Last Rites",
-      "year": 2025,
-      "decade": "2020s",
-      "genres": [
-        "Horror"
-      ],
-      "actors": [
-        "Patrick Wilson",
-        "Vera Farmiga"
-      ],
-      "posterFile": "the-conjuring-last-rites-2025.jpg",
-      "posterPath": "/umvkcIb0XAk486TEmx1V5aVzhbm.jpg"
-    },
-    {
       "id": "the-fantastic-4-first-steps-2025",
       "tmdbId": 617126,
       "title": "The Fantastic 4: First Steps",
@@ -32732,7 +32718,7 @@
         "Josh O'Connor"
       ],
       "posterFile": "wake-up-dead-man-a-knives-out-mystery-2025.jpg",
-      "posterPath": "/iV9LM8aUb83BjCCx2RUnKE5sSQg.jpg"
+      "posterPath": "/qCOGGi8JBVEZMc3DVby8rUivyXz.jpg"
     },
     {
       "id": "warfare-2025",
@@ -32801,7 +32787,7 @@
         "Jacob Elordi"
       ],
       "posterFile": "wuthering-heights-2026.jpg",
-      "posterPath": "/3YBce6dTh1D5oCMITXk2S5QhPt.jpg"
+      "posterPath": "/tHEUPDaoE9qZHNT6d6Bo4jKedbr.jpg"
     },
     {
       "id": "backrooms-2026",
@@ -32887,7 +32873,7 @@
         "Laia Costa"
       ],
       "posterFile": "lee-cronin-s-the-mummy-2026.jpg",
-      "posterPath": "/1q308iixueCU4pFtSYugNOevtNx.jpg"
+      "posterPath": "/lTQoEczVEnkuxHFEGgWYfJB98tL.jpg"
     },
     {
       "id": "masters-of-the-universe-2026",
