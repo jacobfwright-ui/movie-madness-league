@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:47:04.705Z",
+  "generatedAt": "2026-12-15T13:27:19.449Z",
   "source": "TMDb",
   "targetPerGenreDecade": 64,
   "movies": [
@@ -466,7 +466,7 @@
         "Paul Le Mat"
       ],
       "posterFile": "american-graffiti-1973.jpg",
-      "posterPath": "/1tjLivPad2PX8FAzWko7FPIb8d2.jpg"
+      "posterPath": "/25ww5BU2WDnzfCQ46PJy5il9iZE.jpg"
     },
     {
       "id": "andrei-rublev-1973",
@@ -1078,7 +1078,7 @@
         "Brad Dourif"
       ],
       "posterFile": "one-flew-over-the-cuckoo-s-nest-1975.jpg",
-      "posterPath": "/plsE0GBF4iZbmdnadWiomZLsy87.jpg"
+      "posterPath": "/am75OoJrAkhtWQDrVYCSXUyHWd5.jpg"
     },
     {
       "id": "the-rocky-horror-picture-show-1975",
@@ -1971,8 +1971,8 @@
         "Horror"
       ],
       "actors": [
-        "Nancy Allen",
-        "Michael Caine"
+        "Angie Dickinson",
+        "Nancy Allen"
       ],
       "posterFile": "dressed-to-kill-1980.jpg",
       "posterPath": "/oy1m5dd44foNrxV8U9l6Walx82V.jpg"
@@ -2212,7 +2212,7 @@
         "Thomas Haustein"
       ],
       "posterFile": "christiane-f-1981.jpg",
-      "posterPath": "/2uNlG5V0l3X4UjEtRnPUWOGCGK9.jpg"
+      "posterPath": "/lDpiefHM2ferJh4wc1RMPUTVJMp.jpg"
     },
     {
       "id": "escape-from-new-york-1981",
@@ -2620,7 +2620,6 @@
       "year": 1982,
       "decade": "1980s",
       "genres": [
-        "Action",
         "Drama"
       ],
       "actors": [
@@ -3162,6 +3161,22 @@
       ],
       "posterFile": "beverly-hills-cop-1984.jpg",
       "posterPath": "/eBJEvKkhQ0tUt1dBAcTEYW6kCle.jpg"
+    },
+    {
+      "id": "body-double-1984",
+      "tmdbId": 11507,
+      "title": "Body Double",
+      "year": 1984,
+      "decade": "1980s",
+      "genres": [
+        "Crime / Thriller"
+      ],
+      "actors": [
+        "Craig Wasson",
+        "Melanie Griffith"
+      ],
+      "posterFile": "body-double-1984.jpg",
+      "posterPath": "/lRFm5P2AdOGpELwm3HHhmUz6k5I.jpg"
     },
     {
       "id": "conan-the-destroyer-1984",
@@ -6383,7 +6398,7 @@
         "Amy Locane"
       ],
       "posterFile": "cry-baby-1990.jpg",
-      "posterPath": "/u0TXhsAgkzLaLv9n8QnxWmZQAwT.jpg"
+      "posterPath": "/9JQyBD9Z1etUtrHZk5iGIAwNEjz.jpg"
     },
     {
       "id": "dances-with-wolves-1990",
@@ -8057,7 +8072,7 @@
         "Patricia Arquette"
       ],
       "posterFile": "true-romance-1993.jpg",
-      "posterPath": "/AqlPzcILRi0IW0JodKp7pMMNEFt.jpg"
+      "posterPath": "/39lXk6ud6KiJgGbbWI2PUKS7y2.jpg"
     },
     {
       "id": "wayne-s-world-2-1993",
@@ -8988,7 +9003,7 @@
         "Elisabeth Shue"
       ],
       "posterFile": "leaving-las-vegas-1995.jpg",
-      "posterPath": "/wIfP6uLXD9Ptu68SyRx8WuSNNSK.jpg"
+      "posterPath": "/wTrFpGe3U65kXTldIUxuM2hmOAK.jpg"
     },
     {
       "id": "mallrats-1995",
@@ -9057,6 +9072,24 @@
       ],
       "posterFile": "sense-and-sensibility-1995.jpg",
       "posterPath": "/cBK2yL3HqhFvIVd7lLtazWlRZPR.jpg"
+    },
+    {
+      "id": "species-1995",
+      "tmdbId": 9348,
+      "title": "Species",
+      "year": 1995,
+      "decade": "1990s",
+      "genres": [
+        "Action",
+        "Horror",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Natasha Henstridge",
+        "Ben Kingsley"
+      ],
+      "posterFile": "species-1995.jpg",
+      "posterPath": "/cT5wdyo8kT7dycqjrolJ2sHWkFx.jpg"
     },
     {
       "id": "strange-days-1995",
@@ -10681,7 +10714,7 @@
         "Anthony Hopkins"
       ],
       "posterFile": "meet-joe-black-1998.jpg",
-      "posterPath": "/fDPAjvfPMomkKF7cMRmL5Anak61.jpg"
+      "posterPath": "/baH1LWTmKooo35s9YXkGabDJJaG.jpg"
     },
     {
       "id": "out-of-sight-1998",
@@ -11262,7 +11295,7 @@
         "Daniel Baldwin"
       ],
       "posterFile": "vampires-1998.jpg",
-      "posterPath": "/4JhaFBPwyC5IM1rKaRR07Gzutse.jpg"
+      "posterPath": "/iBkoNEyjXNlruGxuiBbUS4iReeq.jpg"
     },
     {
       "id": "what-dreams-may-come-1998",
@@ -12445,7 +12478,7 @@
         "Jared Leto"
       ],
       "posterFile": "requiem-for-a-dream-2000.jpg",
-      "posterPath": "/9BTwsLaMVHOGFlmsSlx5QYCaXb.jpg"
+      "posterPath": "/a1BrBoErndBAYEZZEJaotIJ6CE1.jpg"
     },
     {
       "id": "scary-movie-2000",
@@ -12710,7 +12743,7 @@
         "Jude Law"
       ],
       "posterFile": "a-i-artificial-intelligence-2001.jpg",
-      "posterPath": "/wnUAcUrMRGPPZUDroLeZhSjLkuu.jpg"
+      "posterPath": "/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg"
     },
     {
       "id": "amelie-2001",
@@ -14810,7 +14843,7 @@
         "Diane Kruger"
       ],
       "posterFile": "national-treasure-2004.jpg",
-      "posterPath": "/jKbZBMRFpF2EfFuvrsDZ2uQYsEQ.jpg"
+      "posterPath": "/pxL6E4GBOPUG6CdkO9cUQN5VMwI.jpg"
     },
     {
       "id": "ocean-s-twelve-2004",
@@ -15772,7 +15805,7 @@
         "Reese Witherspoon"
       ],
       "posterFile": "walk-the-line-2005.jpg",
-      "posterPath": "/zMkD6FVikyPNnigoupO7vD5ti9p.jpg"
+      "posterPath": "/p8lPTjvjOjTfvC1E9pmMwcF9vkn.jpg"
     },
     {
       "id": "war-of-the-worlds-2005",
@@ -15904,7 +15937,6 @@
       "decade": "2000s",
       "genres": [
         "Action",
-        "Adventure",
         "Crime / Thriller"
       ],
       "actors": [
@@ -17328,6 +17360,24 @@
       "posterPath": "/15rMz5MRXFp7CP4VxhjYw4y0FUn.jpg"
     },
     {
+      "id": "the-darjeeling-limited-2007",
+      "tmdbId": 4538,
+      "title": "The Darjeeling Limited",
+      "year": 2007,
+      "decade": "2000s",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "actors": [
+        "Owen Wilson",
+        "Adrien Brody"
+      ],
+      "posterFile": "the-darjeeling-limited-2007.jpg",
+      "posterPath": "/oSW5OVXTulaIXcoNwJAp5YEKpbP.jpg"
+    },
+    {
       "id": "the-golden-compass-2007",
       "tmdbId": 2268,
       "title": "The Golden Compass",
@@ -18247,23 +18297,6 @@
       "posterPath": "/7QH5p5BF582k6qHufCKjftfkqWH.jpg"
     },
     {
-      "id": "transporter-3-2008",
-      "tmdbId": 13387,
-      "title": "Transporter 3",
-      "year": 2008,
-      "decade": "2000s",
-      "genres": [
-        "Action",
-        "Crime / Thriller"
-      ],
-      "actors": [
-        "Jason Statham",
-        "Natalya Rudakova"
-      ],
-      "posterFile": "transporter-3-2008.jpg",
-      "posterPath": "/o4w9VF3GRZuXe9NHHvZ07pJespl.jpg"
-    },
-    {
       "id": "tropic-thunder-2008",
       "tmdbId": 7446,
       "title": "Tropic Thunder",
@@ -18854,7 +18887,7 @@
         "Christian Bale"
       ],
       "posterFile": "public-enemies-2009.jpg",
-      "posterPath": "/3KgtekisQBrHRsm2cD5UOB6Ce3k.jpg"
+      "posterPath": "/erUgdWnscRoNKbh61qyVk0U8Bqb.jpg"
     },
     {
       "id": "saw-vi-2009",
@@ -19531,8 +19564,7 @@
       "year": 2010,
       "decade": "2010s",
       "genres": [
-        "Crime / Thriller",
-        "Drama"
+        "Crime / Thriller"
       ],
       "actors": [
         "Leonardo DiCaprio",
@@ -19595,6 +19627,22 @@
       "posterPath": "/pP27zlm9yeKrCeDZLFLP2HKELot.jpg"
     },
     {
+      "id": "the-king-s-speech-2010",
+      "tmdbId": 45269,
+      "title": "The King's Speech",
+      "year": 2010,
+      "decade": "2010s",
+      "genres": [
+        "Drama"
+      ],
+      "actors": [
+        "Colin Firth",
+        "Geoffrey Rush"
+      ],
+      "posterFile": "the-king-s-speech-2010.jpg",
+      "posterPath": "/pVNKXVQFukBaCz6ML7GH3kiPlQP.jpg"
+    },
+    {
       "id": "the-lovely-bones-2010",
       "tmdbId": 7980,
       "title": "The Lovely Bones",
@@ -19610,24 +19658,6 @@
       ],
       "posterFile": "the-lovely-bones-2010.jpg",
       "posterPath": "/kIa9CyK2yiE4CAy7RJPGe7lztse.jpg"
-    },
-    {
-      "id": "the-other-guys-2010",
-      "tmdbId": 27581,
-      "title": "The Other Guys",
-      "year": 2010,
-      "decade": "2010s",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime / Thriller"
-      ],
-      "actors": [
-        "Will Ferrell",
-        "Mark Wahlberg"
-      ],
-      "posterFile": "the-other-guys-2010.jpg",
-      "posterPath": "/wNEHNqo3MgHmj3BUiPSqqq5czcm.jpg"
     },
     {
       "id": "the-social-network-2010",
@@ -23118,7 +23148,7 @@
         "Robbie Amell"
       ],
       "posterFile": "the-duff-2015.jpg",
-      "posterPath": "/A6ScveWmIPL9vSYyULD8ObqyHDQ.jpg"
+      "posterPath": "/aHzdMSKwq9ucnP2yXl5zYIfKgGl.jpg"
     },
     {
       "id": "the-hateful-eight-2015",
@@ -23525,7 +23555,7 @@
         "Chiwetel Ejiofor"
       ],
       "posterFile": "doctor-strange-2016.jpg",
-      "posterPath": "/uGBVj3bEbCoZbDjjl9wTxcygko1.jpg"
+      "posterPath": "/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg"
     },
     {
       "id": "don-t-breathe-2016",
@@ -24526,7 +24556,7 @@
     {
       "id": "it-2017",
       "tmdbId": 346364,
-      "title": "It",
+      "title": "IT",
       "year": 2017,
       "decade": "2010s",
       "genres": [
@@ -24536,7 +24566,7 @@
       ],
       "actors": [
         "Jaeden Martell",
-        "Jeremy Ray Taylor"
+        "Sophia Lillis"
       ],
       "posterFile": "it-2017.jpg",
       "posterPath": "/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg"
@@ -25911,7 +25941,7 @@
     {
       "id": "it-chapter-two-2019",
       "tmdbId": 474350,
-      "title": "It Chapter Two",
+      "title": "IT Chapter Two",
       "year": 2019,
       "decade": "2010s",
       "genres": [
@@ -27077,23 +27107,6 @@
       ],
       "posterFile": "the-outpost-2020.jpg",
       "posterPath": "/saN1UywIQMQNXYx2ag9j2tPwaVl.jpg"
-    },
-    {
-      "id": "the-prom-2020",
-      "tmdbId": 611213,
-      "title": "The Prom",
-      "year": 2020,
-      "decade": "2020s",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "actors": [
-        "Meryl Streep",
-        "James Corden"
-      ],
-      "posterFile": "the-prom-2020.jpg",
-      "posterPath": "/i7An8UravfzqaU7SuumaWEVRqVU.jpg"
     },
     {
       "id": "the-traitor-2020",
@@ -28659,7 +28672,7 @@
         "Xochitl Gomez"
       ],
       "posterFile": "doctor-strange-in-the-multiverse-of-madness-2022.jpg",
-      "posterPath": "/ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg"
+      "posterPath": "/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg"
     },
     {
       "id": "don-t-worry-darling-2022",
@@ -28669,7 +28682,6 @@
       "decade": "2020s",
       "genres": [
         "Crime / Thriller",
-        "Horror",
         "Science Fiction"
       ],
       "actors": [
@@ -29897,7 +29909,6 @@
       "year": 2023,
       "decade": "2020s",
       "genres": [
-        "Action",
         "Drama"
       ],
       "actors": [
@@ -31719,23 +31730,6 @@
       "posterPath": "/A7EByudX0eOzlkQ2FIbogzyazm2.jpg"
     },
     {
-      "id": "the-bikeriders-2024",
-      "tmdbId": 1008409,
-      "title": "The Bikeriders",
-      "year": 2024,
-      "decade": "2020s",
-      "genres": [
-        "Crime / Thriller",
-        "Drama"
-      ],
-      "actors": [
-        "Jodie Comer",
-        "Austin Butler"
-      ],
-      "posterFile": "the-bikeriders-2024.jpg",
-      "posterPath": "/ApMuukdDAOR2rgaFDZIcjfigi64.jpg"
-    },
-    {
       "id": "the-fall-guy-2024",
       "tmdbId": 746036,
       "title": "The Fall Guy",
@@ -32580,6 +32574,22 @@
       "posterPath": "/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
     },
     {
+      "id": "the-conjuring-last-rites-2025",
+      "tmdbId": 1038392,
+      "title": "The Conjuring: Last Rites",
+      "year": 2025,
+      "decade": "2020s",
+      "genres": [
+        "Horror"
+      ],
+      "actors": [
+        "Patrick Wilson",
+        "Vera Farmiga"
+      ],
+      "posterFile": "the-conjuring-last-rites-2025.jpg",
+      "posterPath": "/byWgphT74ClOVa8EOGzYDkl8DVL.jpg"
+    },
+    {
       "id": "the-fantastic-4-first-steps-2025",
       "tmdbId": 617126,
       "title": "The Fantastic 4: First Steps",
@@ -32859,6 +32869,23 @@
       "posterPath": "/ykyRfv7JDofLxXLAwtLXaSuaFfM.jpg"
     },
     {
+      "id": "in-the-grey-2026",
+      "tmdbId": 1122573,
+      "title": "In the Grey",
+      "year": 2026,
+      "decade": "2020s",
+      "genres": [
+        "Action",
+        "Crime / Thriller"
+      ],
+      "actors": [
+        "Henry Cavill",
+        "Jake Gyllenhaal"
+      ],
+      "posterFile": "in-the-grey-2026.jpg",
+      "posterPath": "/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg"
+    },
+    {
       "id": "lee-cronin-s-the-mummy-2026",
       "tmdbId": 1304313,
       "title": "Lee Cronin's The Mummy",
@@ -33022,6 +33049,7 @@
       "decade": "2020s",
       "genres": [
         "Adventure",
+        "Comedy",
         "Science Fiction"
       ],
       "actors": [
@@ -33044,7 +33072,7 @@
       ],
       "actors": [
         "Austin Abrams",
-        "Paul Walter Hauser"
+        "Zach Cherry"
       ],
       "posterFile": "resident-evil-2026.jpg",
       "posterPath": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg"

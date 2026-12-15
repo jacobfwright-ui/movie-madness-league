@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:47:04.705Z",
+  "generatedAt": "2026-12-15T13:27:19.449Z",
   "targetPerGenreDecade": 64,
   "buckets": [
     {
@@ -201,7 +201,7 @@
     {
       "decade": "1990s",
       "category": "Horror",
-      "found": 46,
+      "found": 47,
       "target": 64,
       "ready": false
     },
@@ -222,7 +222,7 @@
     {
       "decade": "1990s",
       "category": "Science Fiction",
-      "found": 58,
+      "found": 59,
       "target": 64,
       "ready": false
     },
