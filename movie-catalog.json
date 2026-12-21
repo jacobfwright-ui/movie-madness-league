@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:27:19.449Z",
+  "generatedAt": "2026-12-21T23:45:27.831Z",
   "source": "TMDb",
   "targetPerGenreDecade": 64,
   "movies": [
@@ -765,7 +765,6 @@
       "year": 1974,
       "decade": "1970s",
       "genres": [
-        "Crime / Thriller",
         "Horror"
       ],
       "actors": [
@@ -2849,7 +2848,7 @@
         "Klaus Maria Brandauer"
       ],
       "posterFile": "never-say-never-again-1983.jpg",
-      "posterPath": "/zhoAL4o1STGgLbLxJ9r1ijfyHC9.jpg"
+      "posterPath": "/d2PHP7mhZ1t4cfYqvWuBvL1IJSd.jpg"
     },
     {
       "id": "octopussy-1983",
@@ -3125,7 +3124,7 @@
         "Robert Englund"
       ],
       "posterFile": "a-nightmare-on-elm-street-1984.jpg",
-      "posterPath": "/b9rMHAAKISRmIonaQd9Cccx0S4X.jpg"
+      "posterPath": "/wGTpGGRMZmyFCcrY2YoxVTIBlli.jpg"
     },
     {
       "id": "amadeus-1984",
@@ -4254,7 +4253,7 @@
         "M. Emmet Walsh"
       ],
       "posterFile": "critters-1986.jpg",
-      "posterPath": "/dxBy4WePZY06Bk5KvXb4K3UnjCy.jpg"
+      "posterPath": "/sGzY4SOziOCaTQ6qC4S16fio5kM.jpg"
     },
     {
       "id": "crocodile-dundee-1986",
@@ -5834,6 +5833,24 @@
       "posterPath": "/3SerZUDoU9TMCXMsQqiXvSWm0uL.jpg"
     },
     {
+      "id": "crimes-and-misdemeanors-1989",
+      "tmdbId": 11562,
+      "title": "Crimes and Misdemeanors",
+      "year": 1989,
+      "decade": "1980s",
+      "genres": [
+        "Comedy",
+        "Crime / Thriller",
+        "Drama"
+      ],
+      "actors": [
+        "Martin Landau",
+        "Mia Farrow"
+      ],
+      "posterFile": "crimes-and-misdemeanors-1989.jpg",
+      "posterPath": "/6vC6MLYUICH57MmEVi1UaNaj2Qs.jpg"
+    },
+    {
       "id": "dead-poets-society-1989",
       "tmdbId": 207,
       "title": "Dead Poets Society",
@@ -6398,7 +6415,7 @@
         "Amy Locane"
       ],
       "posterFile": "cry-baby-1990.jpg",
-      "posterPath": "/9JQyBD9Z1etUtrHZk5iGIAwNEjz.jpg"
+      "posterPath": "/2zs5vObaBeVZmVwpzUIsumUMQzr.jpg"
     },
     {
       "id": "dances-with-wolves-1990",
@@ -7116,7 +7133,7 @@
         "Jennifer Connelly"
       ],
       "posterFile": "the-rocketeer-1991.jpg",
-      "posterPath": "/2tDFRESFwKww1LHRE8W1Exj9edH.jpg"
+      "posterPath": "/n4Pvcc669wrLCkZ7Jl9t12ELY7b.jpg"
     },
     {
       "id": "the-silence-of-the-lambs-1991",
@@ -7710,6 +7727,24 @@
       ],
       "posterFile": "demolition-man-1993.jpg",
       "posterPath": "/dq6AmlVFo92PRuoLCcIyFdoRuxf.jpg"
+    },
+    {
+      "id": "el-mariachi-1993",
+      "tmdbId": 9367,
+      "title": "El Mariachi",
+      "year": 1993,
+      "decade": "1990s",
+      "genres": [
+        "Action",
+        "Crime / Thriller",
+        "War / Western"
+      ],
+      "actors": [
+        "Carlos Gallardo",
+        "Consuelo Gómez"
+      ],
+      "posterFile": "el-mariachi-1993.jpg",
+      "posterPath": "/zRh7K4SV1xQ419m8gzGITak51vc.jpg"
     },
     {
       "id": "falling-down-1993",
@@ -9805,7 +9840,7 @@
         "Winona Ryder"
       ],
       "posterFile": "alien-resurrection-1997.jpg",
-      "posterPath": "/ivgE8yreRjesjApjbe1svgwpHHD.jpg"
+      "posterPath": "/9aRDMlU5Zwpysilm0WCWzU2PCFv.jpg"
     },
     {
       "id": "as-good-as-it-gets-1997",
@@ -12183,6 +12218,24 @@
       "posterPath": "/9uGHEgsiUXjCNq8wdq4r49YL8A1.jpg"
     },
     {
+      "id": "bedazzled-2000",
+      "tmdbId": 1636,
+      "title": "Bedazzled",
+      "year": 2000,
+      "decade": "2000s",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "actors": [
+        "Brendan Fraser",
+        "Elizabeth Hurley"
+      ],
+      "posterFile": "bedazzled-2000.jpg",
+      "posterPath": "/sBV28EVvWsJRosMsEFCbVmpAZEl.jpg"
+    },
+    {
       "id": "billy-elliot-2000",
       "tmdbId": 71,
       "title": "Billy Elliot",
@@ -12357,7 +12410,7 @@
         "Taylor Momsen"
       ],
       "posterFile": "how-the-grinch-stole-christmas-2000.jpg",
-      "posterPath": "/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+      "posterPath": "/1WZbbPApEivA421gCOluuzMMKCk.jpg"
     },
     {
       "id": "me-myself-irene-2000",
@@ -13358,8 +13411,6 @@
       "decade": "2000s",
       "genres": [
         "Action",
-        "Crime / Thriller",
-        "Fantasy",
         "Horror"
       ],
       "actors": [
@@ -14152,6 +14203,24 @@
       "posterPath": "/hCHVDbo6XJGj3r2i4hVjKhE0GKF.jpg"
     },
     {
+      "id": "once-upon-a-time-in-mexico-2003",
+      "tmdbId": 1428,
+      "title": "Once Upon a Time in Mexico",
+      "year": 2003,
+      "decade": "2000s",
+      "genres": [
+        "Action",
+        "Crime / Thriller",
+        "War / Western"
+      ],
+      "actors": [
+        "Antonio Banderas",
+        "Johnny Depp"
+      ],
+      "posterFile": "once-upon-a-time-in-mexico-2003.jpg",
+      "posterPath": "/ETUpGxmLocsfER8GT8w5sOkRG0.jpg"
+    },
+    {
       "id": "open-range-2003",
       "tmdbId": 2055,
       "title": "Open Range",
@@ -14395,7 +14464,7 @@
         "Jonathan Tucker"
       ],
       "posterFile": "the-texas-chainsaw-massacre-2003.jpg",
-      "posterPath": "/781px1eOtfVt1RdIsL4Dt1s3x7R.jpg"
+      "posterPath": "/izLzt8dui9CZOZL44cT7cplfq4u.jpg"
     },
     {
       "id": "underworld-2003",
@@ -14444,8 +14513,8 @@
         "Science Fiction"
       ],
       "actors": [
-        "Hugh Jackman",
-        "Patrick Stewart"
+        "Patrick Stewart",
+        "Hugh Jackman"
       ],
       "posterFile": "x2-2003.jpg",
       "posterPath": "/bst4alFUXCxISwdRUKSMhhkrX1M.jpg"
@@ -14685,7 +14754,7 @@
       ],
       "actors": [
         "Viggo Mortensen",
-        "Zuleikha Robinson"
+        "Omar Sharif"
       ],
       "posterFile": "hidalgo-2004.jpg",
       "posterPath": "/iGzENlBPYJEFWZnye4t3nqWSSp1.jpg"
@@ -15382,7 +15451,7 @@
         "Jamie Foxx"
       ],
       "posterFile": "jarhead-2005.jpg",
-      "posterPath": "/6vdj47RAWOUZBkeQmqToeZ7eaio.jpg"
+      "posterPath": "/55WJCdayHwoXJwRv3prpqscHt2q.jpg"
     },
     {
       "id": "just-like-heaven-2005",
@@ -16292,7 +16361,7 @@
         "Channing Tatum"
       ],
       "posterFile": "she-s-the-man-2006.jpg",
-      "posterPath": "/8exPgs8jLGh26BGSrAyHa9MeFyO.jpg"
+      "posterPath": "/gknRX09VnZxnuHrWDCZ2BwKtjLR.jpg"
     },
     {
       "id": "silent-hill-2006",
@@ -16383,7 +16452,7 @@
         "Matt Damon"
       ],
       "posterFile": "the-departed-2006.jpg",
-      "posterPath": "/nT97ifVT2J1yMQmeq20Qblg61T.jpg"
+      "posterPath": "/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg"
     },
     {
       "id": "the-descent-2006",
@@ -16787,6 +16856,23 @@
       "posterPath": "/ieIoNyJvtwQ6joyG6npTKxnCtGH.jpg"
     },
     {
+      "id": "control-2007",
+      "tmdbId": 5708,
+      "title": "Control",
+      "year": 2007,
+      "decade": "2000s",
+      "genres": [
+        "Drama",
+        "Musical"
+      ],
+      "actors": [
+        "Sam Riley",
+        "Samantha Morton"
+      ],
+      "posterFile": "control-2007.jpg",
+      "posterPath": "/jOJiaOhwrDdwqTRZvZOhbndqHGp.jpg"
+    },
+    {
       "id": "dead-silence-2007",
       "tmdbId": 14001,
       "title": "Dead Silence",
@@ -16816,7 +16902,7 @@
         "Naomi Watts"
       ],
       "posterFile": "eastern-promises-2007.jpg",
-      "posterPath": "/nLwv1pxRCRZucQaqs6oPkq7HH3K.jpg"
+      "posterPath": "/dr9zooF7cGj4hhFzryjbvsXVEeR.jpg"
     },
     {
       "id": "enchanted-2007",
@@ -19289,7 +19375,7 @@
         "Mila Kunis"
       ],
       "posterFile": "black-swan-2010.jpg",
-      "posterPath": "/viWheBd44bouiLCHgNMvahLThqx.jpg"
+      "posterPath": "/2Ghzl7DJqpds76MpjCpUbMfFT8H.jpg"
     },
     {
       "id": "dear-john-2010",
@@ -26603,6 +26689,23 @@
       "posterPath": "/uHpHzbHLSsVmAuuGuQSpyVDZmDc.jpg"
     },
     {
+      "id": "first-cow-2020",
+      "tmdbId": 558582,
+      "title": "First Cow",
+      "year": 2020,
+      "decade": "2020s",
+      "genres": [
+        "Drama",
+        "War / Western"
+      ],
+      "actors": [
+        "John Magaro",
+        "Orion Lee"
+      ],
+      "posterFile": "first-cow-2020.jpg",
+      "posterPath": "/yS41crZ1i0fFxCQbuL7I1Y1VBwm.jpg"
+    },
+    {
       "id": "gretel-hansel-2020",
       "tmdbId": 542224,
       "title": "Gretel & Hansel",
@@ -27780,7 +27883,8 @@
       "decade": "2020s",
       "genres": [
         "Crime / Thriller",
-        "Drama"
+        "Drama",
+        "Horror"
       ],
       "actors": [
         "Bradley Cooper",
@@ -29624,7 +29728,7 @@
         "Taylor John Smith"
       ],
       "posterFile": "where-the-crawdads-sing-2022.jpg",
-      "posterPath": "/n1el846gLDXfhOvrRCsyvaAOQWv.jpg"
+      "posterPath": "/6h5OCqRnWH7Dcm4IeP4JypBdtuI.jpg"
     },
     {
       "id": "whitney-houston-i-wanna-dance-with-somebody-2022",
@@ -32199,8 +32303,8 @@
         "Fantasy"
       ],
       "actors": [
-        "Jamie Lee Curtis",
-        "Lindsay Lohan"
+        "Lindsay Lohan",
+        "Jamie Lee Curtis"
       ],
       "posterFile": "freakier-friday-2025.jpg",
       "posterPath": "/9wV65OmsjLAqBfDnYTkMPutXH8j.jpg"
@@ -32574,22 +32678,6 @@
       "posterPath": "/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
     },
     {
-      "id": "the-conjuring-last-rites-2025",
-      "tmdbId": 1038392,
-      "title": "The Conjuring: Last Rites",
-      "year": 2025,
-      "decade": "2020s",
-      "genres": [
-        "Horror"
-      ],
-      "actors": [
-        "Patrick Wilson",
-        "Vera Farmiga"
-      ],
-      "posterFile": "the-conjuring-last-rites-2025.jpg",
-      "posterPath": "/byWgphT74ClOVa8EOGzYDkl8DVL.jpg"
-    },
-    {
       "id": "the-fantastic-4-first-steps-2025",
       "tmdbId": 617126,
       "title": "The Fantastic 4: First Steps",
@@ -32900,7 +32988,7 @@
         "Laia Costa"
       ],
       "posterFile": "lee-cronin-s-the-mummy-2026.jpg",
-      "posterPath": "/lTQoEczVEnkuxHFEGgWYfJB98tL.jpg"
+      "posterPath": "/oIiP1EaBwjK2XNoSDHwpKMUe5Wm.jpg"
     },
     {
       "id": "masters-of-the-universe-2026",
@@ -33057,7 +33145,7 @@
         "Sandra Hüller"
       ],
       "posterFile": "project-hail-mary-2026.jpg",
-      "posterPath": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg"
+      "posterPath": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg"
     },
     {
       "id": "resident-evil-2026",
@@ -33076,22 +33164,6 @@
       ],
       "posterFile": "resident-evil-2026.jpg",
       "posterPath": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg"
-    },
-    {
-      "id": "scary-movie-2026",
-      "tmdbId": 1273221,
-      "title": "Scary Movie",
-      "year": 2026,
-      "decade": "2020s",
-      "genres": [
-        "Comedy"
-      ],
-      "actors": [
-        "Anna Faris",
-        "Regina Hall"
-      ],
-      "posterFile": "scary-movie-2026.jpg",
-      "posterPath": "/znHT8peERZRWG1ME3r0Db0EV8k8.jpg"
     },
     {
       "id": "scream-7-2026",
@@ -33215,6 +33287,23 @@
       ],
       "posterFile": "the-drama-2026.jpg",
       "posterPath": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg"
+    },
+    {
+      "id": "the-end-of-oak-street-2026",
+      "tmdbId": 1101383,
+      "title": "The End of Oak Street",
+      "year": 2026,
+      "decade": "2020s",
+      "genres": [
+        "Crime / Thriller",
+        "Science Fiction"
+      ],
+      "actors": [
+        "Anne Hathaway",
+        "Ewan McGregor"
+      ],
+      "posterFile": "the-end-of-oak-street-2026.jpg",
+      "posterPath": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg"
     },
     {
       "id": "the-invite-2026",

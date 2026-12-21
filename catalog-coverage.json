@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:27:19.449Z",
+  "generatedAt": "2026-12-21T23:45:27.831Z",
   "targetPerGenreDecade": 64,
   "buckets": [
     {
@@ -26,7 +26,7 @@
     {
       "decade": "1970s",
       "category": "Crime / Thriller",
-      "found": 51,
+      "found": 50,
       "target": 64,
       "ready": false
     },
@@ -229,7 +229,7 @@
     {
       "decade": "1990s",
       "category": "War / Western",
-      "found": 21,
+      "found": 22,
       "target": 64,
       "ready": false
     },
@@ -285,7 +285,7 @@
     {
       "decade": "2000s",
       "category": "Musical",
-      "found": 26,
+      "found": 27,
       "target": 64,
       "ready": false
     },
@@ -306,7 +306,7 @@
     {
       "decade": "2000s",
       "category": "War / Western",
-      "found": 44,
+      "found": 45,
       "target": 64,
       "ready": false
     },
@@ -460,7 +460,7 @@
     {
       "decade": "2020s",
       "category": "War / Western",
-      "found": 40,
+      "found": 41,
       "target": 64,
       "ready": false
     }
