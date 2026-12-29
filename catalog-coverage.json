@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:45:27.831Z",
+  "generatedAt": "2026-12-29T01:13:02.265Z",
   "targetPerGenreDecade": 64,
   "buckets": [
     {
@@ -89,7 +89,7 @@
     {
       "decade": "1980s",
       "category": "Adventure",
-      "found": 56,
+      "found": 57,
       "target": 64,
       "ready": false
     },
@@ -306,7 +306,7 @@
     {
       "decade": "2000s",
       "category": "War / Western",
-      "found": 45,
+      "found": 46,
       "target": 64,
       "ready": false
     },
@@ -439,7 +439,7 @@
     {
       "decade": "2020s",
       "category": "Musical",
-      "found": 24,
+      "found": 25,
       "target": 64,
       "ready": false
     },
@@ -460,7 +460,7 @@
     {
       "decade": "2020s",
       "category": "War / Western",
-      "found": 41,
+      "found": 42,
       "target": 64,
       "ready": false
     }

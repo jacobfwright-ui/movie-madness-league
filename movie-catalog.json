@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:45:27.831Z",
+  "generatedAt": "2026-12-29T01:13:02.265Z",
   "source": "TMDb",
   "targetPerGenreDecade": 64,
   "movies": [
@@ -466,7 +466,7 @@
         "Paul Le Mat"
       ],
       "posterFile": "american-graffiti-1973.jpg",
-      "posterPath": "/25ww5BU2WDnzfCQ46PJy5il9iZE.jpg"
+      "posterPath": "/1tjLivPad2PX8FAzWko7FPIb8d2.jpg"
     },
     {
       "id": "andrei-rublev-1973",
@@ -1145,7 +1145,7 @@
         "Darwin Joston"
       ],
       "posterFile": "assault-on-precinct-13-1976.jpg",
-      "posterPath": "/RtGDEmXbSxE8NThCCY1SXFXLLw.jpg"
+      "posterPath": "/l81ITiYDOMS946yixBirrYN54B6.jpg"
     },
     {
       "id": "carrie-1976",
@@ -1297,7 +1297,7 @@
         "Lee Remick"
       ],
       "posterFile": "the-omen-1976.jpg",
-      "posterPath": "/kMBBlvqdfxnXkfEGugmMwvlBHnU.jpg"
+      "posterPath": "/3SSSFiFR3HCl4SODvSVEZs2uBN5.jpg"
     },
     {
       "id": "the-outlaw-josey-wales-1976",
@@ -2679,7 +2679,7 @@
         "Wilford Brimley"
       ],
       "posterFile": "the-thing-1982.jpg",
-      "posterPath": "/tzGY49kseSE9QAKk47uuDGwnSCu.jpg"
+      "posterPath": "/ob1NaOSYDC4iBaFkTgIUecaMFGT.jpg"
     },
     {
       "id": "tootsie-1982",
@@ -2882,7 +2882,7 @@
         "Sam Neill"
       ],
       "posterFile": "possession-1983.jpg",
-      "posterPath": "/A9bnRn05riOKWftvQlLKa2gl51n.jpg"
+      "posterPath": "/lUFZsUuJ0YyhBXH8D2BFUd6wODm.jpg"
     },
     {
       "id": "return-of-the-jedi-1983",
@@ -2946,7 +2946,8 @@
       "decade": "1980s",
       "genres": [
         "Action",
-        "Crime / Thriller"
+        "Crime / Thriller",
+        "Drama"
       ],
       "actors": [
         "Clint Eastwood",
@@ -2997,6 +2998,7 @@
       "decade": "1980s",
       "genres": [
         "Comedy",
+        "Crime / Thriller",
         "Drama"
       ],
       "actors": [
@@ -3124,7 +3126,7 @@
         "Robert Englund"
       ],
       "posterFile": "a-nightmare-on-elm-street-1984.jpg",
-      "posterPath": "/wGTpGGRMZmyFCcrY2YoxVTIBlli.jpg"
+      "posterPath": "/dHbiMJanYvRgWZP9qfK1KF8TnGT.jpg"
     },
     {
       "id": "amadeus-1984",
@@ -3991,7 +3993,7 @@
         "Dolph Lundgren"
       ],
       "posterFile": "rocky-iv-1985.jpg",
-      "posterPath": "/2MHUit4H6OK5adcOjnCN6suCKOl.jpg"
+      "posterPath": "/v33qcJ5NTYIcoII9CB0A8rSU8VA.jpg"
     },
     {
       "id": "teen-wolf-1985",
@@ -4368,8 +4370,8 @@
         "Fantasy"
       ],
       "actors": [
-        "David Bowie",
-        "Jennifer Connelly"
+        "Jennifer Connelly",
+        "David Bowie"
       ],
       "posterFile": "labyrinth-1986.jpg",
       "posterPath": "/pejayhTVBEL4w8YKSfrhOjjWVlH.jpg"
@@ -5717,6 +5719,7 @@
       "year": 1988,
       "decade": "1980s",
       "genres": [
+        "Adventure",
         "War / Western"
       ],
       "actors": [
@@ -6356,9 +6359,9 @@
       "year": 1990,
       "decade": "1990s",
       "genres": [
-        "Adventure",
         "Comedy",
-        "Science Fiction"
+        "Science Fiction",
+        "War / Western"
       ],
       "actors": [
         "Michael J. Fox",
@@ -7729,24 +7732,6 @@
       "posterPath": "/dq6AmlVFo92PRuoLCcIyFdoRuxf.jpg"
     },
     {
-      "id": "el-mariachi-1993",
-      "tmdbId": 9367,
-      "title": "El Mariachi",
-      "year": 1993,
-      "decade": "1990s",
-      "genres": [
-        "Action",
-        "Crime / Thriller",
-        "War / Western"
-      ],
-      "actors": [
-        "Carlos Gallardo",
-        "Consuelo Gómez"
-      ],
-      "posterFile": "el-mariachi-1993.jpg",
-      "posterPath": "/zRh7K4SV1xQ419m8gzGITak51vc.jpg"
-    },
-    {
       "id": "falling-down-1993",
       "tmdbId": 37094,
       "title": "Falling Down",
@@ -8000,8 +7985,8 @@
         "Horror"
       ],
       "actors": [
-        "Macaulay Culkin",
-        "Elijah Wood"
+        "Elijah Wood",
+        "Macaulay Culkin"
       ],
       "posterFile": "the-good-son-1993.jpg",
       "posterPath": "/6jZ1eef6SCVSMb4o1pSHHq84Nyf.jpg"
@@ -9296,6 +9281,24 @@
       ],
       "posterFile": "a-time-to-kill-1996.jpg",
       "posterPath": "/w8UCke112E9jrhjKcwG32kyhTx5.jpg"
+    },
+    {
+      "id": "broken-arrow-1996",
+      "tmdbId": 9208,
+      "title": "Broken Arrow",
+      "year": 1996,
+      "decade": "1990s",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime / Thriller"
+      ],
+      "actors": [
+        "John Travolta",
+        "Christian Slater"
+      ],
+      "posterFile": "broken-arrow-1996.jpg",
+      "posterPath": "/bBD1PD0RTRuwl0NrSvQEXrmcxZK.jpg"
     },
     {
       "id": "chungking-express-1996",
@@ -12620,7 +12623,7 @@
         "Téa Leoni"
       ],
       "posterFile": "the-family-man-2000.jpg",
-      "posterPath": "/9wToOVsKuf0XeKhlauzCa3D8Gui.jpg"
+      "posterPath": "/9iyQxVjLgFW0ztYKRxnEFtpVTSw.jpg"
     },
     {
       "id": "the-patriot-2000",
@@ -12690,24 +12693,6 @@
       ],
       "posterFile": "unbreakable-2000.jpg",
       "posterPath": "/mLuehrGLiK5zFCyRmDDOH6gbfPf.jpg"
-    },
-    {
-      "id": "what-lies-beneath-2000",
-      "tmdbId": 2655,
-      "title": "What Lies Beneath",
-      "year": 2000,
-      "decade": "2000s",
-      "genres": [
-        "Crime / Thriller",
-        "Drama",
-        "Horror"
-      ],
-      "actors": [
-        "Michelle Pfeiffer",
-        "Harrison Ford"
-      ],
-      "posterFile": "what-lies-beneath-2000.jpg",
-      "posterPath": "/1KqWWhMa4At7hY8uSd0aPbuI7jr.jpg"
     },
     {
       "id": "what-women-want-2000",
@@ -13194,7 +13179,7 @@
         "Alan Ford"
       ],
       "posterFile": "snatch-2001.jpg",
-      "posterPath": "/kIBMvdZ3qLUycHLbT6IFs7UtaCq.jpg"
+      "posterPath": "/kJZoAHq1SLDdWjeNGtlHAnGpmFV.jpg"
     },
     {
       "id": "the-fast-and-the-furious-2001",
@@ -13411,7 +13396,8 @@
       "decade": "2000s",
       "genres": [
         "Action",
-        "Horror"
+        "Horror",
+        "Science Fiction"
       ],
       "actors": [
         "Wesley Snipes",
@@ -14078,6 +14064,24 @@
       ],
       "posterFile": "gothika-2003.jpg",
       "posterPath": "/frSGNQcWx1ek8dCduFYCux1ho7n.jpg"
+    },
+    {
+      "id": "holes-2003",
+      "tmdbId": 8326,
+      "title": "Holes",
+      "year": 2003,
+      "decade": "2000s",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "War / Western"
+      ],
+      "actors": [
+        "Shia LaBeouf",
+        "Sigourney Weaver"
+      ],
+      "posterFile": "holes-2003.jpg",
+      "posterPath": "/o2Dm2mcE1qW8vT0bpsJO5OMBbqa.jpg"
     },
     {
       "id": "honey-2003",
@@ -17368,6 +17372,7 @@
       "decade": "2000s",
       "genres": [
         "Crime / Thriller",
+        "Horror",
         "Science Fiction"
       ],
       "actors": [
@@ -17499,23 +17504,6 @@
       "posterPath": "/dEDLY3KeghKFzks5nTDWdigVikr.jpg"
     },
     {
-      "id": "the-man-from-earth-2007",
-      "tmdbId": 13363,
-      "title": "The Man from Earth",
-      "year": 2007,
-      "decade": "2000s",
-      "genres": [
-        "Drama",
-        "Science Fiction"
-      ],
-      "actors": [
-        "David Lee Smith",
-        "Tony Todd"
-      ],
-      "posterFile": "the-man-from-earth-2007.jpg",
-      "posterPath": "/V086R82gNgWrotaXZFO4JhdgB1.jpg"
-    },
-    {
       "id": "the-mist-2007",
       "tmdbId": 5876,
       "title": "The Mist",
@@ -17633,7 +17621,7 @@
         "Kevin Spacey"
       ],
       "posterFile": "21-2008.jpg",
-      "posterPath": "/efG8Po57alqSlhqHU1lXJ3duG6t.jpg"
+      "posterPath": "/m0UqMrvoJkEEMMel4h6Xs5vBiDl.jpg"
     },
     {
       "id": "27-dresses-2008",
@@ -18034,7 +18022,7 @@
         "Meryl Streep"
       ],
       "posterFile": "mamma-mia-2008.jpg",
-      "posterPath": "/xYLiCWmAMHJubx5jNZ7HuXKjAbV.jpg"
+      "posterPath": "/k6sGwcBczczqijXY4yKrkLgkygI.jpg"
     },
     {
       "id": "marley-me-2008",
@@ -18990,7 +18978,7 @@
         "Costas Mandylor"
       ],
       "posterFile": "saw-vi-2009.jpg",
-      "posterPath": "/aitPLjQ47emKTsYZ6Jdar1yw6X1.jpg"
+      "posterPath": "/xkr0igOiplsHmgaDyAGofbd2sgv.jpg"
     },
     {
       "id": "sherlock-holmes-2009",
@@ -19375,7 +19363,7 @@
         "Mila Kunis"
       ],
       "posterFile": "black-swan-2010.jpg",
-      "posterPath": "/2Ghzl7DJqpds76MpjCpUbMfFT8H.jpg"
+      "posterPath": "/6WWLh04qBKbHE1e0MVYuJbnDy7q.jpg"
     },
     {
       "id": "dear-john-2010",
@@ -23076,7 +23064,7 @@
         "Kodi Smit-McPhee"
       ],
       "posterFile": "slow-west-2015.jpg",
-      "posterPath": "/j3PmbRZvf5KpNbapSjn8b0CpD6a.jpg"
+      "posterPath": "/kcokbapVg4GrXcYvG82wfi4nUU6.jpg"
     },
     {
       "id": "son-of-saul-2015",
@@ -24970,7 +24958,7 @@
         "Anya Taylor-Joy"
       ],
       "posterFile": "split-2017.jpg",
-      "posterPath": "/ow2BSQGKJtZpH2zZY1rmX8eXKAi.jpg"
+      "posterPath": "/8pofyjXGjsSMqX4P9fZVeFDOXmk.jpg"
     },
     {
       "id": "star-wars-the-last-jedi-2017",
@@ -25548,7 +25536,7 @@
         "Alex Wolff"
       ],
       "posterFile": "hereditary-2018.jpg",
-      "posterPath": "/4GFPuL14eXi66V96xBWY73Y9PfR.jpg"
+      "posterPath": "/7ItVaEHvCN6T05n4ucvHejMh8DD.jpg"
     },
     {
       "id": "jurassic-world-fallen-kingdom-2018",
@@ -27051,7 +27039,7 @@
         "Robert Pattinson"
       ],
       "posterFile": "tenet-2020.jpg",
-      "posterPath": "/rrKH3VhHssGTCfPuaEQkxvEoElv.jpg"
+      "posterPath": "/k68nPLbIST6NP96JmTxmZijEvCA.jpg"
     },
     {
       "id": "the-call-of-the-wild-2020",
@@ -27400,7 +27388,7 @@
         "Florence Pugh"
       ],
       "posterFile": "black-widow-2021.jpg",
-      "posterPath": "/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg"
+      "posterPath": "/ytnhzdwtj0YfC5NVWrrPRGSGZb7.jpg"
     },
     {
       "id": "chaos-walking-2021",
@@ -28360,23 +28348,6 @@
       "posterPath": "/1b3dNFDuE7i05TJlXrIC571yR01.jpg"
     },
     {
-      "id": "the-unholy-2021",
-      "tmdbId": 632357,
-      "title": "The Unholy",
-      "year": 2021,
-      "decade": "2020s",
-      "genres": [
-        "Crime / Thriller",
-        "Horror"
-      ],
-      "actors": [
-        "Jeffrey Dean Morgan",
-        "Cricket Brown"
-      ],
-      "posterFile": "the-unholy-2021.jpg",
-      "posterPath": "/bShgiEQoPnWdw4LBrYT5u18JF34.jpg"
-    },
-    {
       "id": "the-world-to-come-2021",
       "tmdbId": 506281,
       "title": "The World to Come",
@@ -28910,7 +28881,7 @@
       ],
       "actors": [
         "Adam Sandler",
-        "Queen Latifah"
+        "Dana Owens"
       ],
       "posterFile": "hustle-2022.jpg",
       "posterPath": "/xWic7kPq13oRxYjbGLApXCnc7pz.jpg"
@@ -30141,7 +30112,7 @@
         "Piper Rubio"
       ],
       "posterFile": "five-nights-at-freddy-s-2023.jpg",
-      "posterPath": "/7BpNtNfxuocYEVREzVMO75hso1l.jpg"
+      "posterPath": "/h3hhfWdBhdb2JLMZprQ1IvBe90h.jpg"
     },
     {
       "id": "freaks-out-2023",
@@ -31379,6 +31350,22 @@
       ],
       "posterFile": "dune-part-two-2024.jpg",
       "posterPath": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg"
+    },
+    {
+      "id": "ennio-2024",
+      "tmdbId": 396194,
+      "title": "Ennio",
+      "year": 2024,
+      "decade": "2020s",
+      "genres": [
+        "Musical"
+      ],
+      "actors": [
+        "Joan Baez",
+        "Sergio Bassetti"
+      ],
+      "posterFile": "ennio-2024.jpg",
+      "posterPath": "/lEuLAubp74HYztEyNYpEx3AoqOu.jpg"
     },
     {
       "id": "fly-me-to-the-moon-2024",
@@ -32678,6 +32665,22 @@
       "posterPath": "/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
     },
     {
+      "id": "the-conjuring-last-rites-2025",
+      "tmdbId": 1038392,
+      "title": "The Conjuring: Last Rites",
+      "year": 2025,
+      "decade": "2020s",
+      "genres": [
+        "Horror"
+      ],
+      "actors": [
+        "Patrick Wilson",
+        "Vera Farmiga"
+      ],
+      "posterFile": "the-conjuring-last-rites-2025.jpg",
+      "posterPath": "/byWgphT74ClOVa8EOGzYDkl8DVL.jpg"
+    },
+    {
       "id": "the-fantastic-4-first-steps-2025",
       "tmdbId": 617126,
       "title": "The Fantastic 4: First Steps",
@@ -32972,6 +32975,23 @@
       ],
       "posterFile": "in-the-grey-2026.jpg",
       "posterPath": "/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg"
+    },
+    {
+      "id": "la-bola-negra-2026",
+      "tmdbId": 1422041,
+      "title": "LA BOLA NEGRA",
+      "year": 2026,
+      "decade": "2020s",
+      "genres": [
+        "Drama",
+        "War / Western"
+      ],
+      "actors": [
+        "Guitarricadelafuente",
+        "Miguel Bernardeau"
+      ],
+      "posterFile": "la-bola-negra-2026.jpg",
+      "posterPath": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg"
     },
     {
       "id": "lee-cronin-s-the-mummy-2026",
